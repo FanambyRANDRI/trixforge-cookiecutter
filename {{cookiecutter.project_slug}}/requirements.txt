@@ -1,0 +1,37 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+
+# Machine Learning
+scikit-learn>=1.5
+xgboost>=2.0
+lightgbm>=4.0
+
+# Deep Learning (optional — uncomment if needed)
+# torch>=2.2
+# tensorflow>=2.16
+
+# Experiment Tracking
+mlflow>=2.13
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=5.22
+
+# App
+streamlit>=1.35
+
+# Config & Environment
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# Utilities
+tqdm>=4.66
+joblib>=1.4
+
+# Dev & Testing
+pytest>=8.2
+jupyter>=1.0
+ipykernel>=6.29

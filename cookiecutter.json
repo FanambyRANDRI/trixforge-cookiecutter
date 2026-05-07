@@ -1,0 +1,9 @@
+{
+    "project_name": "My DS Project",
+    "project_slug": "my_ds_project",
+    "author_name": "Your Name",
+    "author_email": "your@email.com",
+    "description": "A short description of the project.",
+    "python_version": "3.11",
+    "open_source_license": ["MIT", "Apache-2.0", "BSD-3-Clause", "No license"]
+}
